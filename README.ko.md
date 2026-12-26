@@ -43,4 +43,4 @@
 
 모두 이 행성에 모여 있습니다: **[handul.dev](https://handul.dev/)**
 
-<sub>행성과 주민, 이 페이지의 그림은 © 2026 한들에게 권리가 있습니다.</sub>
+<sub>행성과 주민, 이 페이지의 그림은 © 2026 한들. 출처를 적으면 자유롭게 쓸 수 있습니다([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)).</sub>

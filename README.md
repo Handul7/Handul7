@@ -43,4 +43,4 @@ I make small things that are pleasant to look at and useful every day: a planet 
 
 Everything is gathered on the planet: **[handul.dev](https://handul.dev/en/)**
 
-<sub>The planet, its residents and the pictures on this page are © 2026 Handul.</sub>
+<sub>The planet, its residents and the pictures on this page are © 2026 Handul, free to use with a credit ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).</sub>
